@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>三大醫療AI中心 作業系統入口</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = { theme: { extend: { colors: { primary: { 50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 800: '#1e40af', 900: '#1e3a8a' } } } } };</script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  .center-card { position: relative; overflow: hidden; }
+  .center-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, var(--c1), var(--c2)); opacity: .06; transition: opacity .3s; }
+  .center-card:hover::before { opacity: .12; }
+  @keyframes flowDash { to { stroke-dashoffset: -24; } }
+  .flow-line { stroke-dasharray: 8 8; animation: flowDash 1.2s linear infinite; }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<div class="min-h-screen bg-gradient-to-br from-primary-50 via-white to-primary-100">
+  <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6">
+    <div class="flex items-center gap-4">
+      <img src="assets/pwc-logo.png" alt="PwC Logo" class="h-14 w-auto">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent">三大醫療AI中心 作業系統</h1>
+        <p class="text-gray-600 mt-2 text-lg">依衛福部「三大醫療AI中心」制度，對應醫療AI產品商業化的三個關卡：上市前取證、落地執行、上市後影響評估</p>
+        <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-gray-500">
+          <span class="flex items-center"><span class="w-2 h-2 bg-green-400 rounded-full mr-2"></span>三中心系統運行正常</span><span>•</span><span>最後更新: 2026-09-10 09:00</span><span>•</span><span>PwC Taiwan</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <!-- 三關卡流程圖 -->
+    <div class="card static mb-8">
+      <h2 class="text-lg font-semibold text-gray-900 mb-1">醫療AI產品商業化的三個關卡</h2>
+      <p class="text-sm text-gray-500 mb-4">三個中心完全切割、各自獨立作業；僅在「影響性研究」需將AI導入臨床環境時，同步送審至負責任AI執行中心</p>
+      <div class="overflow-x-auto">
+      <svg viewBox="0 0 1160 210" class="w-full min-w-[720px]" role="img" aria-label="三大中心流程">
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9CA3AF"/></marker>
+        </defs>
+        <g>
+          <rect x="40" y="50" width="300" height="100" rx="14" fill="#fff" stroke="#F59E0B" stroke-width="3"/>
+          <text x="190" y="82" text-anchor="middle" font-size="12" fill="#B45309" font-weight="600">上市前 ｜ 回溯性驗證</text>
+          <text x="190" y="108" text-anchor="middle" font-size="18" fill="#111827" font-weight="700">臨床AI取證驗證中心</text>
+          <text x="190" y="132" text-anchor="middle" font-size="12" fill="#6B7280">院內回溯資料驗證效能 → 報告送 TFDA 取證</text>
+        </g>
+        <line x1="345" y1="100" x2="425" y2="100" stroke="#9CA3AF" stroke-width="3" class="flow-line" marker-end="url(#arr)"/>
+        <text x="385" y="88" text-anchor="middle" font-size="11" fill="#6B7280">取證</text>
+        <g>
+          <rect x="430" y="50" width="300" height="100" rx="14" fill="#fff" stroke="#2563EB" stroke-width="3"/>
+          <text x="580" y="82" text-anchor="middle" font-size="12" fill="#1D4ED8" font-weight="600">落地時 ｜ 醫院守門人</text>
+          <text x="580" y="108" text-anchor="middle" font-size="18" fill="#111827" font-weight="700">負責任AI執行中心</text>
+          <text x="580" y="132" text-anchor="middle" font-size="12" fill="#6B7280">審查・在地測試・上線後每 3–6 個月持續監測</text>
+        </g>
+        <line x1="735" y1="100" x2="815" y2="100" stroke="#9CA3AF" stroke-width="3" class="flow-line" marker-end="url(#arr)"/>
+        <text x="775" y="88" text-anchor="middle" font-size="11" fill="#6B7280">落地</text>
+        <g>
+          <rect x="820" y="50" width="300" height="100" rx="14" fill="#fff" stroke="#10B981" stroke-width="3"/>
+          <text x="970" y="82" text-anchor="middle" font-size="12" fill="#047857" font-weight="600">上市後 ｜ 介入性 RCT + HTA</text>
+          <text x="970" y="108" text-anchor="middle" font-size="18" fill="#111827" font-weight="700">AI影響性研究中心</text>
+          <text x="970" y="132" text-anchor="middle" font-size="12" fill="#6B7280">真實臨床結局與衛生經濟證據 → 健保署 HTA 核價</text>
+        </g>
+        <path d="M970,152 V185 H580 V152" fill="none" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+        <text x="775" y="200" text-anchor="middle" font-size="11" fill="#047857">RCT 納入的 AI 須同步送審負責任AI執行中心（納管申請）</text>
+      </svg>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <a href="certification-center/index.html" class="card center-card block" style="--c1:#F59E0B;--c2:#FDE68A">
+        <div class="relative">
+          <div class="flex items-center justify-between mb-4"><div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-100 to-amber-200 flex items-center justify-center shadow"><i data-lucide="badge-check" class="text-amber-700" style="width:28px;height:28px"></i></div><span class="px-2.5 py-1 rounded-full text-xs font-medium bg-amber-100 text-amber-800">上市前</span></div>
+          <h3 class="text-xl font-bold text-gray-900">臨床AI取證驗證中心</h3>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">廠商帶著食藥署的驗證建議提交申請，院內審查後立案，以院內回溯性資料驗證模型效能（AUROC、敏感度等），產出報告供廠商送 TFDA 取證。回溯性、不影響任何病人的診療。</p>
+          <ul class="mt-4 space-y-1.5 text-sm text-gray-700">
+            <li class="flex items-center gap-2"><i data-lucide="layout-dashboard" style="width:15px;height:15px" class="text-amber-600"></i>首頁與案件流程動畫</li>
+            <li class="flex items-center gap-2"><i data-lucide="folder-open" style="width:15px;height:15px" class="text-amber-600"></i>案件總覽、案件詳情頁與驗證報告</li>
+            <li class="flex items-center gap-2"><i data-lucide="clipboard-check" style="width:15px;height:15px" class="text-amber-600"></i>審查作業、驗證作業、稽核報告</li>
+            <li class="flex items-center gap-2"><i data-lucide="users" style="width:15px;height:15px" class="text-amber-600"></i>四角色工作台：廠商／操作／管理／系統管理</li>
+          </ul>
+          <div class="mt-5 inline-flex items-center gap-1 text-amber-700 font-semibold text-sm">進入中心 <i data-lucide="arrow-right" style="width:16px;height:16px"></i></div>
+        </div>
+      </a>
+      <a href="execution-center/index.html" class="card center-card block" style="--c1:#2563EB;--c2:#93C5FD">
+        <div class="relative">
+          <div class="flex items-center justify-between mb-4"><div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center shadow"><i data-lucide="shield-check" class="text-blue-700" style="width:28px;height:28px"></i></div><span class="px-2.5 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-800">落地時</span></div>
+          <h3 class="text-xl font-bold text-gray-900">負責任AI執行中心</h3>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">已取證的 AI 要進醫院使用，醫院要當守門人：審查透明性、資安、臨床價值，在地測試，上線後每 3～6 個月持續監測效能，不達標就要求調校或下架。</p>
+          <ul class="mt-4 space-y-1.5 text-sm text-gray-700">
+            <li class="flex items-center gap-2"><i data-lucide="library" style="width:15px;height:15px" class="text-blue-600"></i>資源清冊、審查作業、稽核報告</li>
+            <li class="flex items-center gap-2"><i data-lucide="clipboard-check" style="width:15px;height:15px" class="text-blue-600"></i>模型驗證：模型指標、外部驗證、上架放行</li>
+            <li class="flex items-center gap-2"><i data-lucide="activity" style="width:15px;height:15px" class="text-blue-600"></i>模型監控：呼叫紀錄、回饋、可解釋性、執行結果、Drift</li>
+            <li class="flex items-center gap-2"><i data-lucide="triangle-alert" style="width:15px;height:15px" class="text-blue-600"></i>風險評估、系統管理</li>
+          </ul>
+          <div class="mt-5 inline-flex items-center gap-1 text-blue-700 font-semibold text-sm">進入中心 <i data-lucide="arrow-right" style="width:16px;height:16px"></i></div>
+        </div>
+      </a>
+      <a href="impact-center/index.html" class="card center-card block" style="--c1:#10B981;--c2:#6EE7B7">
+        <div class="relative">
+          <div class="flex items-center justify-between mb-4"><div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-emerald-100 to-emerald-200 flex items-center justify-center shadow"><i data-lucide="heart-pulse" class="text-emerald-700" style="width:28px;height:28px"></i></div><span class="px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-100 text-emerald-800">上市後</span></div>
+          <h3 class="text-xl font-bold text-gray-900">AI影響性研究中心</h3>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">「準」不等於「讓病人變好」。執行隨機對照試驗：實驗組由 AI 輔助、對照組不用，比較真實臨床結局，加上衛生經濟分析，產出健保署 HTA 小組能核價的證據。受 IRB/GCP 規範。</p>
+          <ul class="mt-4 space-y-1.5 text-sm text-gray-700">
+            <li class="flex items-center gap-2"><i data-lucide="layout-dashboard" style="width:15px;height:15px" class="text-emerald-600"></i>首頁與試驗流程動畫</li>
+            <li class="flex items-center gap-2"><i data-lucide="users" style="width:15px;height:15px" class="text-emerald-600"></i>申請收案、IRB/GCP 審查、受試者收案進度</li>
+            <li class="flex items-center gap-2"><i data-lucide="git-branch" style="width:15px;height:15px" class="text-emerald-600"></i>審查時同步送審負責任AI執行中心</li>
+            <li class="flex items-center gap-2"><i data-lucide="coins" style="width:15px;height:15px" class="text-emerald-600"></i>臨床結局、衛生經濟分析與 HTA 證據報告；四角色工作台</li>
+          </ul>
+          <div class="mt-5 inline-flex items-center gap-1 text-emerald-700 font-semibold text-sm">進入中心 <i data-lucide="arrow-right" style="width:16px;height:16px"></i></div>
+        </div>
+      </a>
+    </div>
+
+    <div class="mt-8 text-xs text-gray-500 text-center">
+      本系統為展示型網站，所有資料皆為模擬資料。三個中心以各自獨立的登入與資料運作；跨中心同步以瀏覽器本機儲存模擬。
+      <button onclick="if(confirm('重置所有中心的示範資料？')){Object.keys(localStorage).filter(k=>k.startsWith('mai.')).forEach(k=>localStorage.removeItem(k));alert('已重置');}" class="ml-2 underline hover:text-gray-700">重置示範資料</button>
+    </div>
+  </main>
+</div>
+<script>lucide.createIcons({ attrs: { 'stroke-width': 1.75 } });</script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<mxfile host="Electron">
+  <diagram name="圖4-影響性研究申請與審核流程" id="pg4">
+    <mxGraphModel dx="693" dy="657" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1560" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n2" parent="1" style="text;html=1;align=center;fontSize=17;fontStyle=1;fontColor=#000000;" value="馬偕紀念醫院　AI 影響性研究申請與審核作業流程（上市後・隨機對照試驗＋衛生經濟分析）" vertex="1">
+          <mxGeometry height="34" width="1480" x="40" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;horizontal=0;fillColor=#B4C7E7;strokeColor=#2E75B5;fontSize=13;fontStyle=1;" value="研究申請、雙軌審查與立案" vertex="1">
+          <mxGeometry height="480" width="32" x="25" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;horizontal=0;fillColor=#B4C7E7;strokeColor=#2E75B5;fontSize=13;fontStyle=1;" value="介入性研究執行" vertex="1">
+          <mxGeometry height="185" width="32" x="25" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;horizontal=0;fillColor=#B4C7E7;strokeColor=#2E75B5;fontSize=13;fontStyle=1;" value="證據產出與結案" vertex="1">
+          <mxGeometry height="215" width="32" x="25" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="主持人填寫&lt;br&gt;「試驗申請表」&lt;br&gt;（RCT 計畫書＋AI 取證資料＋結局指標＋衛經分析計畫）" vertex="1">
+          <mxGeometry height="90" width="200" x="75" y="147.5" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="1　申請提交" vertex="1">
+          <mxGeometry height="165" width="280" x="315" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" parent="n7" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="主持人送出計畫書與統計分析計畫（SAP）&lt;br&gt;狀態「申請提交」" vertex="1">
+          <mxGeometry height="57" width="260" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" parent="n7" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="研究協調師檢核附件（同意書草案、&lt;br&gt;利益衝突聲明、AI 許可證）後受理" vertex="1">
+          <mxGeometry height="57" width="260" x="10" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="2　形式審查" vertex="1">
+          <mxGeometry height="165" width="300" x="650" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" parent="n10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="研究中心審核 AI 取證狀態、試驗設計、&lt;br&gt;隨機分派方式與樣本數計算" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" parent="n10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="確認主要結局為真實臨床結局&lt;br&gt;（死亡率、早期偵測率等，而非模型準確度）" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="形式審查結果" vertex="1">
+          <mxGeometry height="85" width="120" x="1000" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="3　IRB／GCP 審查" vertex="1">
+          <mxGeometry height="143" width="300" x="1180" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" parent="n14" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="IRB 審查風險利益、受試者同意書&lt;br&gt;與弱勢族群保護（介入性研究）" vertex="1">
+          <mxGeometry height="46" width="280" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" parent="n14" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="確認主持人 GCP 資格、資料保護&lt;br&gt;與去識別措施" vertex="1">
+          <mxGeometry height="46" width="280" x="10" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="n6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;" target="n7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="n7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;" target="n10" value="受理">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="n10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="n13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n14" value="通過">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="n13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#C00000;fontColor=#C00000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="n6" value="審查不通過：退回補正（修正計畫書後重新送審）">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="318" />
+              <mxPoint x="175" y="318" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n22" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="4　負責任 AI 同步審查" vertex="1">
+          <mxGeometry height="143" width="300" x="1180" y="372" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" parent="n22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="研究中心將 AI 產品資訊、透明性指標與試驗設計&lt;br&gt;同步送審負責任 AI 執行中心（納管申請）" vertex="1">
+          <mxGeometry height="46" width="280" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" parent="n22" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="執行中心審核透明性、資安與臨床價值；&lt;br&gt;可與 IRB 審查並行辦理" vertex="1">
+          <mxGeometry height="46" width="280" x="10" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="n25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2F0D9;strokeColor=#548235;fontSize=11;fontStyle=1;" value="負責任 AI 執行中心（落地時）　資源清冊 → 審查作業&lt;br&gt;核准後登錄模型清冊；試驗期間持續監測效能與 Drift" vertex="1">
+          <mxGeometry height="50" width="300" x="1180" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="n22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#548235;fontColor=#548235;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n25" value="同步送審／回寫審核結果">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n27" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFE699;strokeColor=#BF9000;fontSize=11;fontStyle=1;" value="IRB 核准&lt;br&gt;且執行中心&lt;br&gt;核准納管" vertex="1">
+          <mxGeometry height="105" width="170" x="985" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="5　核准立案" vertex="1">
+          <mxGeometry height="165" width="330" x="560" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="n29" parent="n28" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="研究中心主任核准立案，完成試驗登錄&lt;br&gt;（ClinicalTrials.gov／院內登錄）" vertex="1">
+          <mxGeometry height="57" width="310" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n30" parent="n28" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="召開啟動會議；AI 納入執行中心模型清冊後&lt;br&gt;始得安裝於臨床環境（實驗組）" vertex="1">
+          <mxGeometry height="57" width="310" x="10" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="n31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#C00000;fontSize=11;" value="不同意／修正後再審：&lt;br&gt;IRB 意見或執行中心退回原因回覆主持人，&lt;br&gt;修正計畫書、同意書或 AI 透明性資料後重新送審" vertex="1">
+          <mxGeometry height="105" width="330" x="90" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" edge="1" parent="1" source="n14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n22" value="IRB 送審（同步送審執行中心）">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" edge="1" parent="1" source="n22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="n27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="n27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="n28" value="皆核准">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" edge="1" parent="1" source="n27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#C00000;fontColor=#C00000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="n31" value="不同意／退回">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="600" />
+              <mxPoint x="255" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e36" edge="1" parent="1" source="n31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n14" value="修正後重新送審">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255" y="340" />
+              <mxPoint x="1330" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n37" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="6　受試者收案" vertex="1">
+          <mxGeometry height="165" width="300" x="315" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="n38" parent="n37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="研究協調師篩選並取得知情同意後納入&lt;br&gt;（同意書簽署須早於隨機分派）" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n39" parent="n37" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="EDC 登錄篩選／同意／納入進度；&lt;br&gt;收案達標後進入隨機分派" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="n40" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="7　隨機分派與追蹤" vertex="1">
+          <mxGeometry height="165" width="300" x="685" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="n41" parent="n40" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="依計畫隨機分派至 AI 輔助組／標準照護組，&lt;br&gt;實驗組病人之診療由 AI 輔助" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n42" parent="n40" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="追蹤主要結局；DSMB 期中分析；&lt;br&gt;執行中心持續監測 AI 效能，不達標得暫停試驗" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="n43" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="8　結局與經濟分析" vertex="1">
+          <mxGeometry height="165" width="300" x="1150" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="n44" parent="n43" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="統計師鎖定資料後執行 ITT 主要／次要&lt;br&gt;結局分析（RR、ARR、NNT、95% CI）" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n45" parent="n43" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="衛生經濟分析師以 Markov 模型估算&lt;br&gt;每人成本、QALY、ICER 與預算影響" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="e46" edge="1" parent="1" source="n28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n37" value="立案啟動">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e47" edge="1" parent="1" source="n37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;" target="n40" value="收案達標">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e48" edge="1" parent="1" source="n40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;" target="n43" value="追蹤完成、資料鎖定">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n49" parent="1" style="swimlane;rounded=1;html=1;startSize=26;fillColor=#DEEBF7;swimlaneFillColor=#FFFFFF;strokeColor=#2E75B5;fontSize=13;fontStyle=1;align=center;" value="9　HTA 報告與結案" vertex="1">
+          <mxGeometry height="165" width="300" x="685" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="n50" parent="n49" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="研究中心彙整臨床效益、安全性與&lt;br&gt;衛生經濟證據，產出 HTA 證據報告" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="n51" parent="n49" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="送健保署 HTA 小組核價；&lt;br&gt;決議登錄後結案、資料歸檔" vertex="1">
+          <mxGeometry height="57" width="280" x="10" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="n52" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFE699;strokeColor=#BF9000;fontSize=11;fontStyle=1;" value="健保署 HTA 小組&lt;br&gt;核價決議" vertex="1">
+          <mxGeometry height="105" width="190" x="1150" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="n53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2E75B5;fontSize=11;" value="納入健保給付&lt;br&gt;（AI 判讀加成）&lt;br&gt;／院內常規使用" vertex="1">
+          <mxGeometry height="85" width="150" x="1385" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="n54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#C00000;fontSize=11;" value="不予給付／有條件給付：&lt;br&gt;補充證據或調整適應症後重新送件" vertex="1">
+          <mxGeometry height="85" width="330" x="315" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="e55" edge="1" parent="1" source="n43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="n49" value="分析完成">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e56" edge="1" parent="1" source="n49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n52" value="報告送件">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e57" edge="1" parent="1" source="n52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#44546A;fontColor=#0070C0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="n53" value="核價通過">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e58" edge="1" parent="1" source="n52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=11;strokeColor=#C00000;fontColor=#C00000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="n54" value="不予給付">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1245" y="1040" />
+              <mxPoint x="480" y="1040" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
