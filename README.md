@@ -2,23 +2,44 @@
 
 以既有「負責任AI治理平台」（React 版）為基礎，改寫為純 HTML / Vanilla JS，並擴充為衛福部「三大醫療AI中心」制度下的三套完全切割的作業系統。
 
-## 開啟方式
+## 線上展示
+
+已部署於 GitHub Pages，免安裝即可瀏覽：
+
+**https://pwc-jack.github.io/ai_governance_three_in_one/**
+
+| 入口 | 網址 |
+|------|------|
+| 三大中心入口 | https://pwc-jack.github.io/ai_governance_three_in_one/ |
+| 臨床AI取證驗證中心 | https://pwc-jack.github.io/ai_governance_three_in_one/certification-center/ |
+| 負責任AI執行中心 | https://pwc-jack.github.io/ai_governance_three_in_one/execution-center/ |
+| AI影響性研究中心 | https://pwc-jack.github.io/ai_governance_three_in_one/impact-center/ |
+
+登入帳號見下方「角色與示範帳號」。所有操作只寫入你自己瀏覽器的 localStorage，不會影響其他使用者；要回到初始狀態，請在入口頁按「重置示範資料」。
+
+## 本機開啟
 
 三個中心皆為靜態網頁，不需要 Node.js。建議以本機 HTTP 伺服器開啟（跨中心同步以瀏覽器 localStorage 模擬，同一來源才會互通）：
 
 ```bash
-cd claude-demo
+git clone https://github.com/Pwc-Jack/ai_governance_three_in_one.git
+cd ai_governance_three_in_one
 python3 -m http.server 8765
 # 瀏覽器開啟 http://localhost:8765/
 ```
 
 也可直接雙擊 `index.html` 以 `file://` 開啟；Tailwind 與 lucide 圖示由 CDN 載入，需要網路連線。
 
+## 部署
+
+GitHub Pages 直接從 `main` 分支的根目錄發布，沒有建置步驟：推送到 `main` 後約一分鐘內線上版本就會更新。根目錄的 `.nojekyll` 用來關閉 Jekyll 處理，讓檔案原樣發布。
+
 ## 目錄結構
 
 ```
-claude-demo/
+ai_governance_three_in_one/
 ├── index.html                 三大中心入口（含三關卡流程圖、重置示範資料）
+├── .nojekyll                  關閉 GitHub Pages 的 Jekyll 處理
 ├── assets/pwc-logo.png
 ├── shared/
 │   ├── base.css               共用樣式（card / btn / badge / 流程動畫 / 列印）
@@ -33,8 +54,12 @@ claude-demo/
 │   ├── pages-monitoring.js    模型監控（Data Drift / 呼叫紀錄 / 使用者回饋 / 可解釋性 / 執行結果紀錄）＋ LLM 監控
 │   ├── pages-risk.js          風險評估（風險評估表 / 風險評估矩陣 / AI風險判斷）
 │   └── pages-admin.js         系統管理與稽核報告內容
-└── impact-center/             3. AI影響性研究中心（上市後）
-    ├── index.html · data.js · app.js · pages-ops.js
+├── impact-center/             3. AI影響性研究中心（上市後）
+│   ├── index.html · data.js · app.js · pages-ops.js
+├── 兩中心功能規劃_四角色.md     取證驗證中心與影響性研究中心的四角色功能規劃
+├── 圖2v2_納管申請與審核流程.drawio              負責任AI執行中心納管流程圖
+├── 圖3_臨床AI取證驗證申請與審核流程.drawio · .png   取證驗證中心流程圖
+└── 圖4_AI影響性研究申請與審核流程.drawio · .png     影響性研究中心流程圖
 ```
 
 ## 三個中心
